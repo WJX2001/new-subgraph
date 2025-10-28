@@ -11,3 +11,4 @@ echo ""
 echo "💡 提示："
 echo "  - 保留数据: docker-compose down"
 echo "  - 清理数据: docker-compose down -v"
+

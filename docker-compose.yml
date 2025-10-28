@@ -38,7 +38,9 @@ services:
       postgres_pass: ''
       postgres_db: graph-node
       ipfs: 'ipfs:5001'
-      ethereum: 'mainnet:https://eth-holesky.g.alchemy.com/v2/BvSZ5ZfdIwB-5SDXMz8PfGcbICYQqwrl'
+      # ethereum: 'roothashpay-testnet:https://rpc-testnet.roothashpay.com'
+      # ethereum: 'mainnet:https://eth-holesky.g.alchemy.com/v2/BvSZ5ZfdIwB-5SDXMz8PfGcbICYQqwrl'
+      ethereum: 'mainnet:https://rpc.roothashpay.com'
     volumes:
       - ./data:/data
 
